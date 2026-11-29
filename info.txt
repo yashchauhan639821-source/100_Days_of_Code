@@ -1,0 +1,3 @@
+Name: time
+Age: 6
+info.txt

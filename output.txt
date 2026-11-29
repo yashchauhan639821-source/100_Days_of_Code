@@ -1,0 +1,3 @@
+NAME: TIME
+AGE: 6
+INFO.TXT
